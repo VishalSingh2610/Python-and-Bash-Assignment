@@ -78,4 +78,4 @@ python readFromFile.py
 Terminal screenshots and task explanations are provided in `Documentation.docx`. Add the screenshots in the marked placeholder areas before submitting.
 
 ## GitHub Repository
-Add the repository URL here: **[PASTE YOUR GITHUB REPOSITORY LINK]**
+Add the repository URL here: **https://github.com/VishalSingh2610/Python-and-Bash-Assignment/tree/main/Python_Bash_Assignment**
